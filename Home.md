@@ -13,3 +13,11 @@
        gzip -dc GCA_003536665.1 | sed 's/^>MGA_[0-9]*|/Balt:/' > B_altitudinis.faa
        gzip -dc GCA_011524435.1 | sed 's/^>MGA_[0-9]*|/Bcab:/' > B_cabrialesii.faa
        gzip -dc GCA_013393615.1 | sed 's/^>MGA_[0-9]*|/Bson:/' > B_sonorensis.faa
+
+3. Access to MBGD (https://mbgd.nibb.ac.jp
+
+4. Click MyMBGD Mode to enter MyMBGD mode.
+
+5. Login as a guest user
+
+6. 
