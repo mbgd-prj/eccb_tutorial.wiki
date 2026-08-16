@@ -14,10 +14,10 @@
        gzip -dc GCA_011524435.1 | sed 's/^>MGA_[0-9]*|/Bcab:/' > B_cabrialesii.faa
        gzip -dc GCA_013393615.1 | sed 's/^>MGA_[0-9]*|/Bson:/' > B_sonorensis.faa
 
-3. Access to MBGD (https://mbgd.nibb.ac.jp
+## Input data on MyMBGD mode
 
-4. Click MyMBGD Mode to enter MyMBGD mode.
+1. Access to MBGD (https://mbgd.nibb.ac.jp) and click MyMBGD Mode to enter MyMBGD mode.
 
-5. Login as a guest user
+1. Login as a guest user and click Enter/Edit Input Data.
 
-6. 
+1. 
