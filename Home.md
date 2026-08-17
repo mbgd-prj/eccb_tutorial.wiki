@@ -2,7 +2,7 @@
 
 ## Preparation
 
-data[mbgd-prj/eccb_tutorial/tree/main/data/bson.gbk](http://github.com)
+data[file](http://github.com/mbgd-prj/eccb_tutorial/tree/main/data/bson.gbk)
 
 1. Download data from Microbiome Datahub
 
