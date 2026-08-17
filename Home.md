@@ -2,8 +2,6 @@
 
 ## Preparation
 
-data[file](http://github.com/mbgd-prj/eccb_tutorial/tree/main/data/bson.gbk)
-
 1. Download data from Microbiome Datahub
 
        wget https://mdatahub.org/api/dl/sequence/protein/GCA_003536665.1
